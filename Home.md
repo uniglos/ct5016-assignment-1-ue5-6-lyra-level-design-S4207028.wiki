@@ -1,0 +1,1 @@
+The first task for Level Design was to make a node map for our multiplayer third-person shooter. I knew I wanted my level to be set in a space station of some kind, and inspired by the famous '3-lane' maps that Call of Duty was famous for before 'Modern Warfare' (2019). But, at the same time. I wanted to make a Capture the Flag map that would be equally inspired to Halo maps.
