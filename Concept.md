@@ -18,7 +18,7 @@ I knew from this I wanted to create a symmetrical map, with possibilities of mak
 
 Next step was the node map itself. I had already set myself my first requirement: no dead ends, a full loop had to be possible. Other requirements came from lectures, such as verticality, it'd be good if I could somehow make a firefight on different heights. This went further, I realised I wanted a central fighting location with corridors leading to it from North, East, South and West. Of course, this is already common, so I wanted it to be unique; this would be done by having only two doors at the bottom, and 2 doors on the second floor of the centre.
 
-<img width="1920" height="1080" alt="Node Map_1" src="https://github.com/user-attachments/assets/a7eaf602-cebb-475a-bb91-29445a10d4a5" />
+<img width="1280" height="720" alt="Node Map_1" src="https://github.com/user-attachments/assets/a7eaf602-cebb-475a-bb91-29445a10d4a5" />
 
 This is the first concept of my node map, I thought to have 4 spawn rooms, 2 on each side, where one would start on the second floor, and one would start on the first. The friendly spawns can either meet up in the middle on the first floor to engage, or they can continue straight onwards to the second floor corridors, where they may immediately engage with the enemy for the control of the central platform in the middle. The primary idea here; you can jump down from the second floor of the centre area to the first floor, but not vice versa, because you'll have to go round. 
 
@@ -30,7 +30,7 @@ This is the first concept of my node map, I thought to have 4 spawn rooms, 2 on 
 
 Node Map V1 ended up being a really solid foundation, in lectures, this node map was ranked A tier, so it was great, but not the best. This is where I'm inspired from a classmate's node map and their use of jump pads, resulting in small, but still important changes to the node map.
 
-<img width="1920" height="1080" alt="Node Map_2" src="https://github.com/user-attachments/assets/02de204d-74b5-49be-875f-88bbfe1ed0a7" />
+<img width="1280" height="720" alt="Node Map_2" src="https://github.com/user-attachments/assets/02de204d-74b5-49be-875f-88bbfe1ed0a7" />
 
 Firstly, I found out that Lyra doesn't have a CTF game mode, only a capture point (which I'll refer to 'domination' from now on), thus I changed the node map to be domination, and as you can see from the key, I made the middle flag on the first floor rather than second. This is because I wanted the second floor to have the purpose of picking out targets in cover, but not be able to take point themselves, contesting the second floor is more like support for the team to take the point. 
 
