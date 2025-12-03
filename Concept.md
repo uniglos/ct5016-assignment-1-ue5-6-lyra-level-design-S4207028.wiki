@@ -6,7 +6,7 @@ The first task for Level Design was to make a node map for our multiplayer third
 
 When it came to other details of the map, I had lamented choosing a symmetrical or an asymmetrical map. On one hand, for symmetrical maps, once I make one half of the map, I've made the rest of the map; this harms replayability for the player. I looked at multiple Halo Capture the Flag maps, some of which were symmetrical, others were asymmetrical. I also noticed some maps were mostly symmetrical, yet had a few key differences to make each side just different enough, such as two rock formations being in the same place, but entirely different shape. The moodboard below shows what I mean. 
 
-<img width="1920" height="1080" alt="MOODBOARD" src="https://github.com/user-attachments/assets/b303d8e2-a5ee-4bae-8b21-90be403d31c7" />
+<img width="1280" height="720" alt="MOODBOARD" src="https://github.com/user-attachments/assets/b303d8e2-a5ee-4bae-8b21-90be403d31c7" />
 
 I knew from this I wanted to create a symmetrical map, with possibilities of making slight differences each side. The node map wouldn't be affected by this decision overall, and would rather be something decided upon in playtests and with the foundation of the map built.
 
