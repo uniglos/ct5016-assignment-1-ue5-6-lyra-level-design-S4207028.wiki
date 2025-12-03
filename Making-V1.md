@@ -32,7 +32,26 @@ This fixed my problem of people being able to get to the second floor of the dom
 ***
 
 
-### Making the corridors and spawns
+### Making the basic Corridors and Spawns
+
+These were all simple, I followed the simple process of: Making a big box, checking the hollow button, making room size adjustments as needed, lining up rooms to corridor, then getting a subtractive box to then cut out a door way. I repeated this process for everything, the angled hallway was a bit more frustrating to get right, needing multiple subtractive boxes to be placed right. For rooms and corridors on the second floor, this was mostly the same process, however, I had to add a floor separately and line that up as well, which is also just a simple box geometry. 
+
+Though, when it came to the players on the first floor getting to the second floor, it became obvious I couldn't have both stairs and a jump pad. So I went with the jump pad, as I wanted these players to be more exposed, with less control when coming up. At first the jump pad was too weak, so I tweaked it's velocity so it's perfectly right as long as you're holding the W key. However, just in case, I made a small slope using stairs. (as a slope would make them slip) for players to catch themselves on. 
+
+Before & After:
+
+<img width="1280" height="720" alt="Copying" src="https://github.com/user-attachments/assets/5d02c535-25aa-4989-aaa8-c616d4cec2ce" />
+
+<img width="1280" height="720" alt="finished exit" src="https://github.com/user-attachments/assets/8cbf7a57-fa08-4920-896c-29b591ed282c" />
 
 
+***
 
+
+### The intersections on the second floor
+
+This is where I'll likely see the second most amount of combat, outside of the dome itself. It's where both teams will meet to try and fight for domination over the second floor of the dome. I wanted it to be a tight combat space, compared to the corridors around it. So I used a cylinder, and extruded one side outward to from the connection to the second floor of the dome. After that, since it's 'hollow' button actually makes it a donut, I used the same trick I did on the dome, therefore making it hollow. 
+
+Further, to give it a more closed combat space, I made another cylinder and put it in the middle of the hollow cylinder the players will be inside of. Making it just big enough so you can't see all the way down the corridor's from the middle, but also just small enough that if you were standing at the very edge, you can. 
+
+To finish this middle bit off, I didn't want the players on the other side of the map to be able to shoot straight through, so I added a box 300 tall and wide, extended it to 800, and then using the modelling tools provided, made one side only 100 wide. Giving the players in the cylinder some cover. Further, with this cover not reaching all the way up, it allows the players to throw grenades over the top. 
