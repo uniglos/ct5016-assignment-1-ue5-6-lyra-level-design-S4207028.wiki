@@ -44,6 +44,10 @@ Before & After:
 
 <img width="1280" height="720" alt="finished exit" src="https://github.com/user-attachments/assets/8cbf7a57-fa08-4920-896c-29b591ed282c" />
 
+Finally, for the basic corridors, it was the room that would contain the stairs, the capture point that's side-specific and the first floor entrance into the dome. I used linear stairs to make the basic stairs, but it felt empty, it needed something to break it apart, there was no cover on the stairs. So my solution was to add more stairs. I copy and pasted the stairs I had just placed, and made the steps much bigger, about 200 units tall, while decreasing the amount of steps to 3. This resulted in a nice piece of cover that separated the stairs. Players coming up can hide behind it for cover, and players guarding the flag upstairs have the height advantage and walk on the bigger stairs.
+
+<img width="1280" height="720" alt="Linear_Stair trick" src="https://github.com/user-attachments/assets/8db13e1d-dcc3-4be8-a45b-b415827dd7ba" />
+
 
 ***
 
@@ -55,3 +59,13 @@ This is where I'll likely see the second most amount of combat, outside of the d
 Further, to give it a more closed combat space, I made another cylinder and put it in the middle of the hollow cylinder the players will be inside of. Making it just big enough so you can't see all the way down the corridor's from the middle, but also just small enough that if you were standing at the very edge, you can. 
 
 To finish this middle bit off, I didn't want the players on the other side of the map to be able to shoot straight through, so I added a box 300 tall and wide, extended it to 800, and then using the modelling tools provided, made one side only 100 wide. Giving the players in the cylinder some cover. Further, with this cover not reaching all the way up, it allows the players to throw grenades over the top. 
+
+
+***
+
+
+### Teleporters and Setting Spawns
+
+By this point, I realised there isn't any stairs or even a corridor to get to the other friendly spawn. With the walking being a bit slower than I'd like, if there was a corridor there, it'd be a small trek, hurting players overall. So, to make up with this, I added teleporters. The main problem here is that I made the first floor and second floor, but from each opposing side, (see image below) so I'll have to link the teleporters after. 
+
+<img width="720" height="720" alt="Half_view" src="https://github.com/user-attachments/assets/b2aa64db-28d3-4f96-8b6e-7d7634b79ca1" />
