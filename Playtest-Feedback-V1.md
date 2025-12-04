@@ -41,3 +41,13 @@ Next, most people heavily disliked the lack of a dash and the lack of any health
 Finally, to finish off the feedback, I had asked a general question of how to make the map more space themed. As at this point, it still has a bright sunny sky outside. I got a variety of answers, some of which I knew would be stretch goals (adding a destroyed space station outside) and others I knew I could do (neon lighting).
 
 <img width="728" height="490" alt="FEEDBACK5" src="https://github.com/user-attachments/assets/7745018c-d866-4a30-a598-97d0e2676fa6" />
+
+
+***
+
+
+### Considerations
+* Fix inputs
+* Incorporate dash in some way (or increase walk speed?)
+* Add more cover
+* Lean into space theme more
