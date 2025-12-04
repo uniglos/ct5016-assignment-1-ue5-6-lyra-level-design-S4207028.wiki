@@ -108,4 +108,4 @@ Due to the geometry now being a static mesh, I could no longer manipulate it by 
 
 Half the map was done, now all I needed to do was copy it, paste it, and then flip it, precisely right. So that's what I did, after pasting, I flipped it by 180 degrees and used the dome doors to line it all up. It was nearly perfect, but not entirely, the dome doors for example, the subtractive boxes are now below the priority of the walls. So I went to the previous subtractive boxes of the dome doors, copy and pasted them, and that fixed it. Then, all that was left was to link up the teleporters and submit for the play test.
 
-<img width="1382" height="1326" alt="Copy paste completed!" src="https://github.com/user-attachments/assets/95eac552-a026-4985-91f5-5e50cdaf997d" />
+<img width="720" height="720" alt="Copy paste completed!" src="https://github.com/user-attachments/assets/95eac552-a026-4985-91f5-5e50cdaf997d" />
