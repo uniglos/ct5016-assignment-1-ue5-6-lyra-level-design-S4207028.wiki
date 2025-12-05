@@ -109,3 +109,13 @@ Due to the geometry now being a static mesh, I could no longer manipulate it by 
 Half the map was done, now all I needed to do was copy it, paste it, and then flip it, precisely right. So that's what I did, after pasting, I flipped it by 180 degrees and used the dome doors to line it all up. It was nearly perfect, but not entirely, the dome doors for example, the subtractive boxes are now below the priority of the walls. So I went to the previous subtractive boxes of the dome doors, copy and pasted them, and that fixed it. Then, all that was left was to link up the teleporters and submit for the play test.
 
 <img width="720" height="720" alt="Copy paste completed!" src="https://github.com/user-attachments/assets/95eac552-a026-4985-91f5-5e50cdaf997d" />
+
+
+***
+
+
+### Admin problems
+
+However, building wasn't as easy as I would have liked. As it kept failing when I was packaging it. After about an hour of searching, I found it was due to the Epic Games launcher not recognising the one and only account on my PC as the admin, and after going through the command console some more, it was mainly due to the files themselves needing admin permission. So I gave all the epic games files admin permission, and it worked! (Bonus: I no longer need to click 'open as admin' when launching Epic Games.)
+
+<img width="1280" height="720" alt="PACKAGE FAILED" src="https://github.com/user-attachments/assets/5b3e26d6-a07c-41ca-971b-643e3d231c48" />
