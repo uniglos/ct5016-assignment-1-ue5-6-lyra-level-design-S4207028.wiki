@@ -34,4 +34,20 @@ Though I can easily make some windows with subtractive geometry, what's the poin
 
 ### Dome
 
-Next was the Dome, it was lacking in a lot of ways, and I needed to give it some love. Though people enjoyed it, it was too barren and too open. Everything here would be turned into a static mesh
+Next was the Dome, it was lacking in a lot of ways, and I needed to give it some love. Though people enjoyed it, it was too barren and too open. Everything here (cover wise) would be turned into a static mesh. I wanted the dome to be almost a greenhouse, like this is where the space station gets all its oxygen from, so I created garden towers stacked upon one another, almost like shelves, and then trees which would be made with a simple cylinder and cone. However, to keep the feeling of it being sci-fi, I looked at the cover I had already placed, which was meant to be two server rows and a desk either side. Right now, they were just boxes, so I detailed them, gave the servers slots and screens, and then gave the desk computers (the computers being the only thing without a collision, because a monitor, would not stop a bullet). 
+
+I also increased the size of the point, and the central platform on the second floor by about 50 units, as I felt it was a bit tight before when crossing it. All these changes, resulted in the dome from going from the before image, to the after.
+
+<img width="1280" height="720" alt="V1 DOME PLACEMENTS" src="https://github.com/user-attachments/assets/2c5290c4-801d-4b59-b494-4d34291bd47c" />
+
+<img width="1280" height="720" alt="All cover added to dome" src="https://github.com/user-attachments/assets/c0597a5b-79b2-4d89-8e58-c9935b3b14df" />
+
+(NOTE: Servers and PCs weren't updated when this screenshot was taken.)
+
+Now that the Dome was looking like an acceptable playable space, I decided to finally add the one thing that was missing for any greenhouse: windows. I took a cylinder, made it hollow and subtractive, and then put it in the roof, and adjusted sizes accordingly, creating a really awesome effect when inside the dome.
+
+<img width="1280" height="720" alt="DOME ROOF" src="https://github.com/user-attachments/assets/5ad5af3e-60e0-4d6f-8fc8-bb09b593e330" />
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/086f2255-133a-469d-bd31-29810eee0fd7" />
+
+I wanted to add more, but due to the bug fixing taking up most of my time, V2 development ended here, and it was time for the playtest.
